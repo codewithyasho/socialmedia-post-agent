@@ -1,0 +1,56 @@
+blog_writing_task:
+  description: >
+    Write an engaging blog post on {topic} using the blog writer agent. The blog post should be informative and captivating for readers.
+    The blog post should be around 800 words.
+
+  expected_output: >
+    An engaging 800 words blog post on {topic}.
+    The blog post should be well-written, accessible, and enjoyable to read.
+
+  agent: blog_writer
+
+linkedin_post_task:
+  description: >
+    Create a professional LinkedIn post on {topic} using the LinkedIn post writer agent. The post should be concise and impactful.
+    The LinkedIn post should be around 150-200 words. And also provide relevant hashtags at the end.
+
+  expected_output: >
+    A professional LinkedIn post on {topic}.
+    The post should be concise, impactful, and engaging.
+    Include relevant hashtags at the end.
+
+  agent: linkedin_post_writer
+
+twitter_post_task:
+  description: >
+    Compose an engaging Twitter post on {topic} using the Twitter post writer agent. The tweet should be concise and thought-provoking.
+    The Twitter post should be around 280 characters. And also provide relevant hashtags at the end.
+  expected_output: >
+    An engaging Twitter post on {topic}.
+    The tweet should be concise, thought-provoking, and capture the essence of {topic}.
+    Include relevant hashtags at the end.
+
+  agent: twitter_post_writer
+
+medium_article_task:
+  description: >
+    Write a comprehensive Medium article on {topic} using the Medium article writer agent. The article should be well-researched and informative.
+    The Medium article should be around 1200-1500 words.
+
+  expected_output: >
+    A comprehensive Medium article on {topic}.
+    The article should be well-researched, informative, and engaging for readers.
+
+  agent: medium_article_writer
+
+youtube_script_task:
+  description: >
+    Create an engaging YouTube video script on {topic} with 3 catchy youtube titles using the YouTube script writer agent. The script should be structured and captivating.
+    Create the youtube script for a video of around 20 minutes.
+
+  expected_output: >
+    An engaging YouTube video script on {topic}.
+    The script should be well-structured, captivating, and suitable for a video format.
+    also provide 3 catchy youtube titles at the beginning.
+
+  agent: youtube_script_writer
