@@ -89,7 +89,7 @@ socialmedia-post-crew/
 
 4. **Install dependencies**
    ```bash
-   pip install crewai streamlit python-dotenv
+   pip install crewai crewai-tools litellm streamlit python-dotenv fastapi
    ```
 
 5. **Create a `.env` file** (if needed for API keys)
