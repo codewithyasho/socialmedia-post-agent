@@ -1,0 +1,6 @@
+crewai 
+crewai-tools
+litellm
+streamlit
+python-dotenv
+fastapi
